@@ -52,3 +52,5 @@
 @media (max-width: 520px) {
   .nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+.floating-wa[hidden] { display: none; }

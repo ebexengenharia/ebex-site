@@ -14,3 +14,11 @@ if (floating && 'IntersectionObserver' in window) {
   });
   buttons.forEach(button => observer.observe(button));
 }
+const comparador = document.querySelector('.supervisorio input');
+if (comparador) {
+  const atualizar = () => {
+    comparador.parentElement.style.setProperty('--pos', (Number(comparador.value) * 1.08 - 4) + '%');
+  };
+  comparador.addEventListener('input', atualizar);
+  atualizar();
+}

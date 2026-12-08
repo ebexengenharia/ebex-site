@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 620" role="img" aria-labelledby="t d">
-<title id="t">Contorno da chapa do olhal</title><desc id="d">Ilustração do desenho de corte. Largura de 170 mm e altura de 270 mm.</desc>
-<rect width="500" height="620" fill="white"/>
-<g transform="translate(74 92) scale(2.28)" stroke="#087443" fill="none" stroke-width="1.7"><path d="M24 27Q28 24 34 24H94L100 29V157L94 164H54L15 78Q10 65 17 48Z"/><circle cx="47" cy="61" r="10"/><g stroke-width="1.5"><circle cx="92" cy="34" r="3.5"/><circle cx="92" cy="59" r="3.5"/><circle cx="92" cy="86" r="3.5"/><circle cx="92" cy="114" r="3.5"/><circle cx="92" cy="151" r="3.5"/></g></g>
-<g stroke="#34493f" fill="none" stroke-width="2"><path d="M102 132V85M302 132V85M102 95H302M320 147H369M320 466H369M357 147V466"/><path d="m102 95 10 -4v8z M302 95l-10 -4v8z M357 147l-4 10h8z M357 466l-4 -10h8z" fill="#34493f"/></g>
-<g fill="#17392b" font-family="Arial,sans-serif" text-anchor="middle"><text x="202" y="76" font-size="26">170 mm</text><text transform="translate(390 307) rotate(-90)" font-size="26">270 mm</text><text x="250" y="548" font-size="20">Esquema ilustrativo do contorno</text><text x="250" y="580" font-size="18">Chapa SAE 1020 · 25,4 mm</text></g></svg>
